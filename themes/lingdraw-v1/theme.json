@@ -1,0 +1,286 @@
+{
+  "id": "lingdraw-v1",
+  "name": "灵绘-初版",
+  "nameEn": "LingDraw Origin",
+  "version": "1.0.0",
+  "description": "白底明艳 · 纯白高对比 + 8 色点缀 + 渐变只点亮标题里的几个字",
+  "tags": [
+    "light",
+    "high-contrast",
+    "gradient",
+    "glass",
+    "3d"
+  ],
+  "mode": "light",
+  "source": "LingDraw original",
+  "sourceNote": "本主题为 LingDraw 原创自制主题样式：配色、字体、动效参数、设计令牌、组件与提示词均为自主设计，不依赖任何外部样式来源。",
+  "site": {
+    "order": 1,
+    "edition": "L1",
+    "series": "L",
+    "status": "stable",
+    "releaseDate": "2026-12-11",
+    "headline": "纯白为纸，渐变为笔",
+    "subhead": "灵绘风格样式正式问世的第一套视觉语言：高对比、大留白，把颜色留给最该被看见的那几个字。",
+    "intro": [
+      "灵绘-初版是 LingDraw 的第一套正式风格，也是整套变量契约的参照实现。它用纯白底与近黑字建立极高对比，8 个强调色只占约 8% 的画面，主渐变仅出现在标题中的少数文字上，并带 8 秒流光。",
+      "所有视觉参数都以 --ld-* 变量表达：换一组值就是另一套风格，业务侧写的 ld-* 类名与组件完全不用改。因此它可以被原生 HTML、Vue、React、Web Component 直接针对性调用，也能在同一页面只给某个容器换肤。"
+    ],
+    "features": [
+      {
+        "no": "01",
+        "title": "纯白高对比",
+        "desc": "#ffffff 底 / #0f1115 字 / #e7e7e2 发丝描边，大留白让内容自己说话。"
+      },
+      {
+        "no": "02",
+        "title": "渐变只点亮几个字",
+        "desc": "100deg 蓝、紫、粉、黄依次过渡，8s 流光，绝不铺满背景。"
+      },
+      {
+        "no": "03",
+        "title": "8 色语义槽",
+        "desc": "8 个强调色只作点缀，每个都有明确语义与可替换的变量名。"
+      },
+      {
+        "no": "04",
+        "title": "克制的动效",
+        "desc": "conic 光晕、canvas 点阵、±9° 倾斜、3D cover flow，全部响应 reduced-motion。"
+      }
+    ],
+    "specs": [
+      {
+        "group": "颜色",
+        "label": "页面底色",
+        "value": "#ffffff"
+      },
+      {
+        "group": "颜色",
+        "label": "主文字",
+        "value": "#0f1115"
+      },
+      {
+        "group": "颜色",
+        "label": "描边",
+        "value": "#e7e7e2"
+      },
+      {
+        "group": "颜色",
+        "label": "主强调色",
+        "value": "#7b5cff"
+      },
+      {
+        "group": "渐变",
+        "label": "主渐变",
+        "value": "100deg 蓝、紫、粉、黄依次过渡"
+      },
+      {
+        "group": "字体",
+        "label": "中文标题",
+        "value": "800 / 1.06 / -.03em"
+      },
+      {
+        "group": "字体",
+        "label": "等宽标签",
+        "value": "JetBrains Mono 11px / .12em"
+      },
+      {
+        "group": "形状",
+        "label": "卡片圆角",
+        "value": "22px · 按钮 999px"
+      },
+      {
+        "group": "效果",
+        "label": "玻璃模糊",
+        "value": "blur(14px)"
+      },
+      {
+        "group": "动效",
+        "label": "滚动进场",
+        "value": ".9s cubic-bezier(.2,.7,.2,1)"
+      },
+      {
+        "group": "布局",
+        "label": "内容最大宽",
+        "value": "1360px"
+      }
+    ],
+    "useCases": [
+      "产品落地页",
+      "文档与博客",
+      "SaaS 控制台",
+      "个人作品集"
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-11",
+        "text": "灵绘风格样式正式问世：作为 LingDraw 契约的首个参照实现发布，纳入灵绘品牌并定名「灵绘-初版」。"
+      }
+    ],
+    "accent": "#7b5cff"
+  },
+  "tokens": {
+    "--ld-bg": "#ffffff",
+    "--ld-bg-2": "#f6f6f3",
+    "--ld-fg": "#0f1115",
+    "--ld-muted": "#5f6470",
+    "--ld-border": "#e7e7e2",
+    "--ld-on-accent": "#ffffff",
+    "--ld-accent-1": "#f2b21b",
+    "--ld-accent-2": "#2fcf5a",
+    "--ld-accent-3": "#7b5cff",
+    "--ld-accent-4": "#2f6bff",
+    "--ld-accent-5": "#ff6a2b",
+    "--ld-accent-6": "#ff3e9a",
+    "--ld-accent-7": "#12b8e9",
+    "--ld-accent-8": "#12b886",
+    "--ld-primary": "#7b5cff",
+    "--ld-success": "#2fcf5a",
+    "--ld-info": "#2f6bff",
+    "--ld-warn": "#f2b21b",
+    "--ld-danger": "#ff3e9a",
+    "--ld-gradient": "linear-gradient(100deg,#2f6bff 0%,#7b5cff 35%,#ff3e9a 65%,#f2b21b 100%)",
+    "--ld-gradient-conic": "conic-gradient(from 200deg at 50% 50%,#2f6bff,#7b5cff,#ff3e9a,#f2b21b,#2fcf5a,#2f6bff)",
+    "--ld-gradient-soft": "linear-gradient(150deg,#f1ecff,#ffe9f3 60%,#fff6dc)",
+    "--ld-font-zh": "\"PingFang SC\",\"Hiragino Sans GB\",\"Noto Sans SC\",\"Microsoft YaHei\",system-ui,sans-serif",
+    "--ld-font-mono": "\"JetBrains Mono\",ui-monospace,\"SF Mono\",Menlo,Consolas,monospace",
+    "--ld-font-serif": "\"Instrument Serif\",Georgia,\"Times New Roman\",serif",
+    "--ld-font-pixel": "\"Silkscreen\",\"JetBrains Mono\",monospace",
+    "--ld-fs-hero": "clamp(38px,5vw,78px)",
+    "--ld-fs-h2": "clamp(34px,4.4vw,64px)",
+    "--ld-fs-body": "18px",
+    "--ld-ls-tight": "-.03em",
+    "--ld-ls-mono": ".12em",
+    "--ld-r-pill": "999px",
+    "--ld-r-sm": "8px",
+    "--ld-r-md": "12px",
+    "--ld-r-lg": "22px",
+    "--ld-r-xl": "28px",
+    "--ld-shadow-hover": "0 8px 20px rgba(15,17,21,.08)",
+    "--ld-shadow-card": "0 20px 40px -30px rgba(15,17,21,.25)",
+    "--ld-shadow-float": "0 20px 40px -10px rgba(15,17,21,.18)",
+    "--ld-glass": "rgba(255,255,255,.72)",
+    "--ld-glass-strong": "rgba(255,255,255,.88)",
+    "--ld-blur": "blur(14px)",
+    "--ld-d-fast": ".2s",
+    "--ld-d-mid": ".3s",
+    "--ld-d-card": ".55s",
+    "--ld-d-flow": ".8s",
+    "--ld-d-reveal": ".9s",
+    "--ld-d-sheen": "8s",
+    "--ld-d-aura": "24s",
+    "--ld-d-pulse": "1.8s",
+    "--ld-d-bob": "3s",
+    "--ld-e-out": "cubic-bezier(.2,.7,.2,1)",
+    "--ld-e-flow": "cubic-bezier(.2,.8,.2,1)",
+    "--ld-e-pop": "cubic-bezier(.2,.9,.25,1.2)",
+    "--ld-aura-blur": "90px",
+    "--ld-aura-opacity": ".28",
+    "--ld-tilt-deg": "9deg",
+    "--ld-flow-ry": "32deg",
+    "--ld-flow-z": "260px",
+    "--ld-dot-spacing": "22px",
+    "--ld-dot-r": "2px",
+    "--ld-dot-alpha": ".55",
+    "--ld-max": "1360px",
+    "--ld-pad": "24px",
+    "--ld-gap": "20px"
+  },
+  "swatches": [
+    {
+      "key": "--ld-bg",
+      "label": "BG",
+      "desc": "页面底色 · 纯白"
+    },
+    {
+      "key": "--ld-bg-2",
+      "label": "BG2",
+      "desc": "次级面 · 微暖浅灰"
+    },
+    {
+      "key": "--ld-fg",
+      "label": "INK",
+      "desc": "主文字 · 近黑带蓝"
+    },
+    {
+      "key": "--ld-muted",
+      "label": "MUTE",
+      "desc": "次要文字 · 冷灰"
+    },
+    {
+      "key": "--ld-border",
+      "label": "LINE",
+      "desc": "1px 描边 / 分隔线"
+    },
+    {
+      "key": "--ld-accent-1",
+      "label": "A1",
+      "desc": "黄 · 品牌主色"
+    },
+    {
+      "key": "--ld-accent-2",
+      "label": "A2",
+      "desc": "绿 · 成功 / 增长"
+    },
+    {
+      "key": "--ld-accent-3",
+      "label": "A3",
+      "desc": "紫 · 焦点 / 链接"
+    },
+    {
+      "key": "--ld-accent-4",
+      "label": "A4",
+      "desc": "蓝 · 渐变起点"
+    },
+    {
+      "key": "--ld-accent-5",
+      "label": "A5",
+      "desc": "橙 · 复盘 / 提醒"
+    },
+    {
+      "key": "--ld-accent-6",
+      "label": "A6",
+      "desc": "粉 · 转化"
+    },
+    {
+      "key": "--ld-accent-7",
+      "label": "A7",
+      "desc": "青 · 状态提醒"
+    },
+    {
+      "key": "--ld-accent-8",
+      "label": "A8",
+      "desc": "墨绿 · 辅助"
+    }
+  ],
+  "font": {
+    "webfonts": [
+      "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Silkscreen&display=swap"
+    ],
+    "note": "中文走系统字体栈，不加载中文 Web Font；西文三款异步加载并带系统回退。"
+  },
+  "motion": {
+    "dotColors": [
+      "#2f6bff",
+      "#7b5cff",
+      "#ff3e9a",
+      "#f2b21b",
+      "#2fcf5a"
+    ],
+    "params": {
+      "dotSpacing": 22,
+      "dotRadius": 2,
+      "dotAlpha": 0.55,
+      "auraBlur": "90px",
+      "auraOpacity": 0.28,
+      "tiltDeg": 9,
+      "flowRotateY": 32,
+      "flowTranslateZ": 260
+    }
+  },
+  "prompt": {
+    "zh": "纯白底 #ffffff、近黑字 #0f1115、极浅描边 #e7e7e2，高对比大留白；8 色强调仅作点缀（约 8%），主渐变 100deg 蓝、紫、粉、黄依次过渡，只用于标题中的少数文字并带 8s 流光。中文系统字体栈，标题 800 字重 / -.03em / 1.06 行高；JetBrains Mono 11px 大写字距 .12em 作标签；Instrument Serif 仅用于价格。药丸按钮 999px、卡片 22px + 1px 描边、顶栏 blur(14px) 毛玻璃、极淡投影、内容最大宽 1360px。动效：conic 光晕 blur(90px) 24s 旋转、canvas 彩色点阵、±9deg 鼠标倾斜、3D cover flow、.9s 滚动进场。禁用框架 / 图标库 / emoji 主视觉 / 中文 Web Font / 满屏渐变；必须响应 prefers-reduced-motion。",
+    "en": "Pure white #ffffff canvas, near-black #0f1115 text, hairline #e7e7e2 borders, generous whitespace. Eight accent colors used sparingly (~8%); the 100deg blue-violet-pink-yellow gradient highlights only a few words in headings with an 8s sheen. Chinese system font stack, headings at weight 800 / -.03em / 1.06 line-height; JetBrains Mono 11px uppercase labels at .12em tracking; Instrument Serif for prices only. 999px pill buttons, 22px cards with 1px borders, blur(14px) glass header, very soft shadows, 1360px max width. Motion: conic aura blur(90px) spinning 24s, canvas dot field, +/-9deg tilt, 3D cover flow, .9s scroll reveal. No frameworks, icon libraries, emoji as hero, Chinese webfonts or full-bleed gradients; honor prefers-reduced-motion."
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": "midnight",
+  "name": "午夜霓虹",
+  "nameEn": "Midnight Neon",
+  "version": "1.0.0",
+  "description": "深底霓虹 · 近黑蓝底 + 冷色高饱和强调 + 玻璃面板与霓虹描边",
+  "tags": [
+    "dark",
+    "neon",
+    "glass",
+    "gradient"
+  ],
+  "mode": "dark",
+  "source": "LingDraw original",
+  "sourceNote": "灵绘原创主题，用于演示「同一套契约下并列多个风格」。",
+  "tokens": {
+    "--ld-bg": "#0b0d12",
+    "--ld-bg-2": "#151a24",
+    "--ld-fg": "#eef1f7",
+    "--ld-muted": "#98a2b3",
+    "--ld-border": "#2a3140",
+    "--ld-on-accent": "#0b0d12",
+    "--ld-accent-1": "#ffd166",
+    "--ld-accent-2": "#4ade80",
+    "--ld-accent-3": "#a78bfa",
+    "--ld-accent-4": "#60a5fa",
+    "--ld-accent-5": "#fb923c",
+    "--ld-accent-6": "#f472b6",
+    "--ld-accent-7": "#22d3ee",
+    "--ld-accent-8": "#2dd4bf",
+    "--ld-primary": "#a78bfa",
+    "--ld-success": "#4ade80",
+    "--ld-info": "#60a5fa",
+    "--ld-warn": "#ffd166",
+    "--ld-danger": "#f472b6",
+    "--ld-gradient": "linear-gradient(100deg,#22d3ee 0%,#a78bfa 40%,#f472b6 70%,#ffd166 100%)",
+    "--ld-gradient-conic": "conic-gradient(from 200deg at 50% 50%,#22d3ee,#a78bfa,#f472b6,#ffd166,#4ade80,#22d3ee)",
+    "--ld-gradient-soft": "linear-gradient(150deg,#1a1740,#2a1436 60%,#10202a)",
+    "--ld-font-zh": "\"PingFang SC\",\"Hiragino Sans GB\",\"Noto Sans SC\",\"Microsoft YaHei\",system-ui,sans-serif",
+    "--ld-font-mono": "\"JetBrains Mono\",ui-monospace,\"SF Mono\",Menlo,Consolas,monospace",
+    "--ld-font-serif": "\"Instrument Serif\",Georgia,\"Times New Roman\",serif",
+    "--ld-font-pixel": "\"Silkscreen\",\"JetBrains Mono\",monospace",
+    "--ld-fs-hero": "clamp(38px,5vw,78px)",
+    "--ld-fs-h2": "clamp(34px,4.4vw,64px)",
+    "--ld-fs-body": "18px",
+    "--ld-ls-tight": "-.03em",
+    "--ld-ls-mono": ".12em",
+    "--ld-r-pill": "999px",
+    "--ld-r-sm": "8px",
+    "--ld-r-md": "12px",
+    "--ld-r-lg": "22px",
+    "--ld-r-xl": "28px",
+    "--ld-shadow-hover": "0 8px 24px rgba(0,0,0,.55)",
+    "--ld-shadow-card": "0 20px 50px -30px rgba(0,0,0,.9)",
+    "--ld-shadow-float": "0 24px 50px -12px rgba(0,0,0,.7)",
+    "--ld-glass": "rgba(11,13,18,.72)",
+    "--ld-glass-strong": "rgba(11,13,18,.88)",
+    "--ld-blur": "blur(14px)",
+    "--ld-d-fast": ".2s",
+    "--ld-d-mid": ".3s",
+    "--ld-d-card": ".55s",
+    "--ld-d-flow": ".8s",
+    "--ld-d-reveal": ".9s",
+    "--ld-d-sheen": "8s",
+    "--ld-d-aura": "24s",
+    "--ld-d-pulse": "1.8s",
+    "--ld-d-bob": "3s",
+    "--ld-e-out": "cubic-bezier(.2,.7,.2,1)",
+    "--ld-e-flow": "cubic-bezier(.2,.8,.2,1)",
+    "--ld-e-pop": "cubic-bezier(.2,.9,.25,1.2)",
+    "--ld-aura-blur": "100px",
+    "--ld-aura-opacity": ".34",
+    "--ld-tilt-deg": "9deg",
+    "--ld-flow-ry": "32deg",
+    "--ld-flow-z": "260px",
+    "--ld-dot-spacing": "22px",
+    "--ld-dot-r": "2px",
+    "--ld-dot-alpha": ".6",
+    "--ld-max": "1360px",
+    "--ld-pad": "24px",
+    "--ld-gap": "20px"
+  },
+  "swatches": [
+    {
+      "key": "--ld-bg",
+      "label": "BG",
+      "desc": "页面底色 · 近黑蓝"
+    },
+    {
+      "key": "--ld-bg-2",
+      "label": "BG2",
+      "desc": "次级面 · 深蓝灰"
+    },
+    {
+      "key": "--ld-fg",
+      "label": "INK",
+      "desc": "主文字 · 冷白"
+    },
+    {
+      "key": "--ld-muted",
+      "label": "MUTE",
+      "desc": "次要文字 · 石板灰"
+    },
+    {
+      "key": "--ld-border",
+      "label": "LINE",
+      "desc": "1px 描边 / 分隔线"
+    },
+    {
+      "key": "--ld-accent-1",
+      "label": "A1",
+      "desc": "琥珀 · 品牌主色"
+    },
+    {
+      "key": "--ld-accent-2",
+      "label": "A2",
+      "desc": "薄荷 · 成功"
+    },
+    {
+      "key": "--ld-accent-3",
+      "label": "A3",
+      "desc": "薰衣草 · 焦点"
+    },
+    {
+      "key": "--ld-accent-4",
+      "label": "A4",
+      "desc": "湖蓝 · 渐变起点"
+    },
+    {
+      "key": "--ld-accent-5",
+      "label": "A5",
+      "desc": "珊瑚 · 提醒"
+    },
+    {
+      "key": "--ld-accent-6",
+      "label": "A6",
+      "desc": "霓虹粉 · 转化"
+    },
+    {
+      "key": "--ld-accent-7",
+      "label": "A7",
+      "desc": "青 · 信息"
+    },
+    {
+      "key": "--ld-accent-8",
+      "label": "A8",
+      "desc": "青绿 · 辅助"
+    }
+  ],
+  "font": {
+    "webfonts": [
+      "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Silkscreen&display=swap"
+    ],
+    "note": "与灵绘-初版共用一个字体契约，仅换色；证明「换肤不改业务代码」。"
+  },
+  "motion": {
+    "dotColors": [
+      "#22d3ee",
+      "#a78bfa",
+      "#f472b6",
+      "#ffd166",
+      "#4ade80"
+    ],
+    "params": {
+      "dotSpacing": 22,
+      "dotRadius": 2,
+      "dotAlpha": 0.6,
+      "auraBlur": "100px",
+      "auraOpacity": 0.34,
+      "tiltDeg": 9,
+      "flowRotateY": 32,
+      "flowTranslateZ": 260
+    }
+  },
+  "site": {
+    "order": 2,
+    "edition": "L2",
+    "series": "L",
+    "status": "stable",
+    "releaseDate": "2026-12-11",
+    "headline": "把白昼关掉，让霓虹说话",
+    "subhead": "同一套 --ld-* 契约下的深色变体：不动一行业务代码，只换一组变量值。",
+    "intro": [
+      "午夜霓虹是灵绘系列的第二套风格，用来证明「主题即数据」不是口号：它与灵绘-初版共用完全相同的 ld-* 组件和 65 个变量槽，只把颜色、玻璃透明度、阴影与光晕参数换掉。",
+      "在业务侧，从白底切到深底只需要 LingDraw.use('midnight')；若只想让某个容器变深，调用 LingDraw.scoped(el, 'midnight') 即可同页并存。"
+    ],
+    "features": [
+      {
+        "no": "01",
+        "title": "近黑蓝底",
+        "desc": "#0b0d12 底 / #eef1f7 冷白字，深色不等于低对比。"
+      },
+      {
+        "no": "02",
+        "title": "冷调霓虹",
+        "desc": "青、薰衣草、霓虹粉、琥珀依次过渡，8 色高饱和强调只作点缀。"
+      },
+      {
+        "no": "03",
+        "title": "深色玻璃",
+        "desc": "半透明面板 + blur(14px)，纯黑大扩散投影托起层次。"
+      },
+      {
+        "no": "04",
+        "title": "契约不变",
+        "desc": "组件类名、字号阶梯、动效模块与灵绘-初版完全一致。"
+      }
+    ],
+    "specs": [
+      {
+        "group": "颜色",
+        "label": "页面底色",
+        "value": "#0b0d12"
+      },
+      {
+        "group": "颜色",
+        "label": "主文字",
+        "value": "#eef1f7"
+      },
+      {
+        "group": "颜色",
+        "label": "描边",
+        "value": "#2a3140"
+      },
+      {
+        "group": "颜色",
+        "label": "主强调色",
+        "value": "#a78bfa"
+      },
+      {
+        "group": "渐变",
+        "label": "主渐变",
+        "value": "100deg 青、薰衣草、霓虹粉、琥珀依次过渡"
+      },
+      {
+        "group": "字体",
+        "label": "中文标题",
+        "value": "800 / 1.06 / -.03em"
+      },
+      {
+        "group": "形状",
+        "label": "卡片圆角",
+        "value": "22px · 按钮 999px"
+      },
+      {
+        "group": "效果",
+        "label": "玻璃模糊",
+        "value": "blur(14px)"
+      },
+      {
+        "group": "效果",
+        "label": "光晕",
+        "value": "blur(100px) / opacity .34"
+      },
+      {
+        "group": "布局",
+        "label": "内容最大宽",
+        "value": "1360px"
+      }
+    ],
+    "useCases": [
+      "开发者工具",
+      "数据看板",
+      "夜间模式",
+      "游戏与社区"
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-11",
+        "text": "作为灵绘系列第 2 套风格发布，用于验证同一契约下并列多个风格。"
+      }
+    ],
+    "accent": "#a78bfa"
+  },
+  "prompt": {
+    "zh": "近黑蓝底 #0b0d12、冷白字 #eef1f7、石板灰次要文字 #98a2b3、深蓝灰描边 #2a3140；大留白高对比，8 色冷调高饱和强调仅作点缀，主渐变 100deg 青、薰衣草、霓虹粉、琥珀依次过渡，只点亮标题中少数文字并带 8s 流光。玻璃面板使用深色半透明 + blur(14px)，卡片 22px 圆角配霓虹描边，阴影用纯黑大扩散。字体与字号阶梯沿用灵绘契约；动效增加光晕模糊至 100px、透明度 .34。必须响应 prefers-reduced-motion。",
+    "en": "Near-black blue #0b0d12 canvas, cool white #eef1f7 text, slate #98a2b3 secondary, deep blue-grey #2a3140 hairlines; generous whitespace and high contrast. Eight cool saturated accents used sparingly; 100deg cyan-lavender-neon-pink-amber gradient highlights only a few words with an 8s sheen. Dark translucent glass panels with blur(14px), 22px cards with neon borders, pure-black diffused shadows. Typography follows the LingDraw contract; aura blur increased to 100px at .34 opacity. Honor prefers-reduced-motion."
+  }
+}

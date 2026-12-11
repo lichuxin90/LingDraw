@@ -1,0 +1,25 @@
+# LingDraw / 灵绘 · 风格库 AI 入口
+
+> LingDraw 是零依赖的多主题样式契约：业务只依赖 `--ld-*` 变量与 `ld-*` 组件，风格是一组 JSON 令牌。
+> 把下面任一「AI 直调地址」发给 AI，AI 读取单个 md 即可直接把该风格应用到页面，无需复制提示词。
+
+## 风格（AI 直调地址）
+
+- [灵绘-初版 · L1（华丽好看）](ai/lingdraw-v1.md)：白底明艳 · 纯白高对比 + 8 色点缀 + 渐变只点亮标题里的几个字
+- [午夜霓虹 · L2（华丽好看）](ai/midnight.md)：深底霓虹 · 近黑蓝底 + 冷色高饱和强调 + 玻璃面板与霓虹描边
+
+## 系列与版本代号规则
+
+- L 系列 = 华丽好看（视觉表现型，渐变 / 光晕 / 动效丰富）。
+- D 系列 = 简洁主题版（简约实用型，克制配色与动效）。
+- 代号按系列内递增：L1 / L2 / L3…、D1 / D2 / D3…；主题 id 是技术标识，不用代号命名。
+
+## 核心文件（均相对仓库根目录）
+
+- [下载完整包](download/lingdraw-starter.zip)：解压即用的开箱包（契约层 + 动效 + 全部主题 + AI 说明 + 最小示例）。
+- [契约层 CSS](lingdraw.css)：`--ld-*` 默认值与全部 `ld-*` 组件、keyframes。
+- [全主题 CSS](lib/lingdraw.all.css)：单文件用 `data-ld-theme` 切换全部风格。
+- [运行时 bundle](lib/lingdraw.bundle.js)：`use()` / `scoped()` / `tokens()` / `prompt()`。
+- [风格目录](catalog.json)：机器可读的全部主题与 AI 指令。
+
+> 版权所有 © 2026 LingDraw.320300.com。保留所有权利。许可说明见 NOTICE.md。

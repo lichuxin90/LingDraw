@@ -1,0 +1,278 @@
+{
+  "name": "LingDraw",
+  "nameZh": "灵绘",
+  "version": "1.0.0",
+  "defaultTheme": "lingdraw-v1",
+  "firstRelease": "2026-12-11",
+  "seriesRules": {
+    "L": "华丽好看（L 系列）：视觉表现型，渐变 / 光晕 / 动效丰富，如灵绘-初版",
+    "D": "简洁主题版（D 系列）：简约实用型，克制配色与动效，适合后台 / 文档 / 工具",
+    "editionPattern": "^[LD]\\d+$",
+    "note": "面向用户的版本代号按系列内递增：L1 / L2 / L3…、D1 / D2 / D3…。主题 id 是技术标识，不用代号命名。"
+  },
+  "generatedAt": "2026-12-11",
+  "themes": [
+    {
+      "id": "lingdraw-v1",
+      "name": "灵绘-初版",
+      "nameEn": "LingDraw Origin",
+      "version": "1.0.0",
+      "description": "白底明艳 · 纯白高对比 + 8 色点缀 + 渐变只点亮标题里的几个字",
+      "mode": "light",
+      "tags": [
+        "light",
+        "high-contrast",
+        "gradient",
+        "glass",
+        "3d"
+      ],
+      "series": "L",
+      "seriesLabel": "华丽好看",
+      "edition": "L1",
+      "ai": {
+        "file": "ai/lingdraw-v1.md",
+        "index": "llms.txt",
+        "integration": {
+          "html": "<link rel=\"stylesheet\" href=\"lingdraw.css\">\n<link rel=\"stylesheet\" href=\"lib/themes/lingdraw-v1.css\">\n\n<body class=\"ld-root\">\n  <h1 class=\"ld-display\">你好，<span class=\"ld-grad\">灵绘</span></h1>\n  <a class=\"ld-btn ld-btn--fill\">主按钮</a>\n</body>\n\n<!-- 运行期切换 / 组件级换肤（可选） -->\n<script src=\"lingdraw.bundle.js\"></script>\n<script>LingDraw.init({ theme: 'lingdraw-v1' });</script>",
+          "vue": "<!-- index.html 先引入 lingdraw.css 与 lingdraw.bundle.js（见「原生 HTML」页签） -->\n<script setup>\nimport { ref, onMounted } from 'vue';\n\nconst box = ref(null);\nonMounted(() => {\n  window.LingDraw.init({ theme: 'lingdraw-v1' });      // 全局\n  window.LingDraw.scoped(box.value, 'midnight'); // 只给这个容器换肤\n});\n</script>\n\n<template>\n  <div ref=\"box\" class=\"ld-root\">\n    <h1 class=\"ld-display\">你好，<span class=\"ld-grad\">灵绘</span></h1>\n  </div>\n</template>",
+          "react": "// index.html 先引入 lingdraw.css 与 lingdraw.bundle.js（见「原生 HTML」页签）\nimport { useEffect, useRef } from 'react';\n\nexport default function App() {\n  const box = useRef(null);\n  useEffect(() => {\n    window.LingDraw.init({ theme: 'lingdraw-v1' });      // 全局\n    window.LingDraw.scoped(box.current, 'midnight'); // 只给这个容器换肤\n  }, []);\n  return (\n    <div ref={box} className=\"ld-root\">\n      <h1 className=\"ld-display\">你好，<span className=\"ld-grad\">灵绘</span></h1>\n    </div>\n  );\n}",
+          "wc": "<link rel=\"stylesheet\" href=\"lingdraw.css\">\n<script src=\"lingdraw.bundle.js\"></script>\n<script>\n  customElements.define('ling-draw', class extends HTMLElement {\n    connectedCallback() {\n      this.classList.add('ld-root');\n      LingDraw.scoped(this, this.getAttribute('theme') || 'lingdraw-v1');\n    }\n  });\n</script>\n\n<ling-draw theme=\"lingdraw-v1\">这套风格只作用于这个容器</ling-draw>\n<!-- Vue / React / Angular / Svelte / Astro / 原生 HTML 均可直接写 -->"
+        },
+        "command": "请读取 ai/lingdraw-v1.md，按其中的 --ld-* 令牌、ld-* 组件与接入代码，把「灵绘-初版」（L1 · 华丽好看）风格应用到我的页面；保持业务结构不变。"
+      },
+      "site": {
+        "order": 1,
+        "edition": "L1",
+        "status": "stable",
+        "releaseDate": "2026-12-11",
+        "headline": "纯白为纸，渐变为笔",
+        "subhead": "灵绘风格样式正式问世的第一套视觉语言：高对比、大留白，把颜色留给最该被看见的那几个字。",
+        "intro": [
+          "灵绘-初版是 LingDraw 的第一套正式风格，也是整套变量契约的参照实现。它用纯白底与近黑字建立极高对比，8 个强调色只占约 8% 的画面，主渐变仅出现在标题中的少数文字上，并带 8 秒流光。",
+          "所有视觉参数都以 --ld-* 变量表达：换一组值就是另一套风格，业务侧写的 ld-* 类名与组件完全不用改。因此它可以被原生 HTML、Vue、React、Web Component 直接针对性调用，也能在同一页面只给某个容器换肤。"
+        ],
+        "features": [
+          {
+            "no": "01",
+            "title": "纯白高对比",
+            "desc": "#ffffff 底 / #0f1115 字 / #e7e7e2 发丝描边，大留白让内容自己说话。"
+          },
+          {
+            "no": "02",
+            "title": "渐变只点亮几个字",
+            "desc": "100deg 蓝、紫、粉、黄依次过渡，8s 流光，绝不铺满背景。"
+          },
+          {
+            "no": "03",
+            "title": "8 色语义槽",
+            "desc": "8 个强调色只作点缀，每个都有明确语义与可替换的变量名。"
+          },
+          {
+            "no": "04",
+            "title": "克制的动效",
+            "desc": "conic 光晕、canvas 点阵、±9° 倾斜、3D cover flow，全部响应 reduced-motion。"
+          }
+        ],
+        "specs": [
+          {
+            "group": "颜色",
+            "label": "页面底色",
+            "value": "#ffffff"
+          },
+          {
+            "group": "颜色",
+            "label": "主文字",
+            "value": "#0f1115"
+          },
+          {
+            "group": "颜色",
+            "label": "描边",
+            "value": "#e7e7e2"
+          },
+          {
+            "group": "颜色",
+            "label": "主强调色",
+            "value": "#7b5cff"
+          },
+          {
+            "group": "渐变",
+            "label": "主渐变",
+            "value": "100deg 蓝、紫、粉、黄依次过渡"
+          },
+          {
+            "group": "字体",
+            "label": "中文标题",
+            "value": "800 / 1.06 / -.03em"
+          },
+          {
+            "group": "字体",
+            "label": "等宽标签",
+            "value": "JetBrains Mono 11px / .12em"
+          },
+          {
+            "group": "形状",
+            "label": "卡片圆角",
+            "value": "22px · 按钮 999px"
+          },
+          {
+            "group": "效果",
+            "label": "玻璃模糊",
+            "value": "blur(14px)"
+          },
+          {
+            "group": "动效",
+            "label": "滚动进场",
+            "value": ".9s cubic-bezier(.2,.7,.2,1)"
+          },
+          {
+            "group": "布局",
+            "label": "内容最大宽",
+            "value": "1360px"
+          }
+        ],
+        "useCases": [
+          "产品落地页",
+          "文档与博客",
+          "SaaS 控制台",
+          "个人作品集"
+        ],
+        "changelog": [
+          {
+            "version": "1.0.0",
+            "date": "2026-12-11",
+            "text": "灵绘风格样式正式问世：作为 LingDraw 契约的首个参照实现发布，纳入灵绘品牌并定名「灵绘-初版」。"
+          }
+        ],
+        "accent": "#7b5cff"
+      }
+    },
+    {
+      "id": "midnight",
+      "name": "午夜霓虹",
+      "nameEn": "Midnight Neon",
+      "version": "1.0.0",
+      "description": "深底霓虹 · 近黑蓝底 + 冷色高饱和强调 + 玻璃面板与霓虹描边",
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "neon",
+        "glass",
+        "gradient"
+      ],
+      "series": "L",
+      "seriesLabel": "华丽好看",
+      "edition": "L2",
+      "ai": {
+        "file": "ai/midnight.md",
+        "index": "llms.txt",
+        "integration": {
+          "html": "<link rel=\"stylesheet\" href=\"lingdraw.css\">\n<link rel=\"stylesheet\" href=\"lib/themes/midnight.css\">\n\n<body class=\"ld-root\">\n  <h1 class=\"ld-display\">你好，<span class=\"ld-grad\">灵绘</span></h1>\n  <a class=\"ld-btn ld-btn--fill\">主按钮</a>\n</body>\n\n<!-- 运行期切换 / 组件级换肤（可选） -->\n<script src=\"lingdraw.bundle.js\"></script>\n<script>LingDraw.init({ theme: 'midnight' });</script>",
+          "vue": "<!-- index.html 先引入 lingdraw.css 与 lingdraw.bundle.js（见「原生 HTML」页签） -->\n<script setup>\nimport { ref, onMounted } from 'vue';\n\nconst box = ref(null);\nonMounted(() => {\n  window.LingDraw.init({ theme: 'midnight' });      // 全局\n  window.LingDraw.scoped(box.value, 'lingdraw-v1'); // 只给这个容器换肤\n});\n</script>\n\n<template>\n  <div ref=\"box\" class=\"ld-root\">\n    <h1 class=\"ld-display\">你好，<span class=\"ld-grad\">灵绘</span></h1>\n  </div>\n</template>",
+          "react": "// index.html 先引入 lingdraw.css 与 lingdraw.bundle.js（见「原生 HTML」页签）\nimport { useEffect, useRef } from 'react';\n\nexport default function App() {\n  const box = useRef(null);\n  useEffect(() => {\n    window.LingDraw.init({ theme: 'midnight' });      // 全局\n    window.LingDraw.scoped(box.current, 'lingdraw-v1'); // 只给这个容器换肤\n  }, []);\n  return (\n    <div ref={box} className=\"ld-root\">\n      <h1 className=\"ld-display\">你好，<span className=\"ld-grad\">灵绘</span></h1>\n    </div>\n  );\n}",
+          "wc": "<link rel=\"stylesheet\" href=\"lingdraw.css\">\n<script src=\"lingdraw.bundle.js\"></script>\n<script>\n  customElements.define('ling-draw', class extends HTMLElement {\n    connectedCallback() {\n      this.classList.add('ld-root');\n      LingDraw.scoped(this, this.getAttribute('theme') || 'midnight');\n    }\n  });\n</script>\n\n<ling-draw theme=\"midnight\">这套风格只作用于这个容器</ling-draw>\n<!-- Vue / React / Angular / Svelte / Astro / 原生 HTML 均可直接写 -->"
+        },
+        "command": "请读取 ai/midnight.md，按其中的 --ld-* 令牌、ld-* 组件与接入代码，把「午夜霓虹」（L2 · 华丽好看）风格应用到我的页面；保持业务结构不变。"
+      },
+      "site": {
+        "order": 2,
+        "edition": "L2",
+        "status": "stable",
+        "releaseDate": "2026-12-11",
+        "headline": "把白昼关掉，让霓虹说话",
+        "subhead": "同一套 --ld-* 契约下的深色变体：不动一行业务代码，只换一组变量值。",
+        "intro": [
+          "午夜霓虹是灵绘系列的第二套风格，用来证明「主题即数据」不是口号：它与灵绘-初版共用完全相同的 ld-* 组件和 65 个变量槽，只把颜色、玻璃透明度、阴影与光晕参数换掉。",
+          "在业务侧，从白底切到深底只需要 LingDraw.use('midnight')；若只想让某个容器变深，调用 LingDraw.scoped(el, 'midnight') 即可同页并存。"
+        ],
+        "features": [
+          {
+            "no": "01",
+            "title": "近黑蓝底",
+            "desc": "#0b0d12 底 / #eef1f7 冷白字，深色不等于低对比。"
+          },
+          {
+            "no": "02",
+            "title": "冷调霓虹",
+            "desc": "青、薰衣草、霓虹粉、琥珀依次过渡，8 色高饱和强调只作点缀。"
+          },
+          {
+            "no": "03",
+            "title": "深色玻璃",
+            "desc": "半透明面板 + blur(14px)，纯黑大扩散投影托起层次。"
+          },
+          {
+            "no": "04",
+            "title": "契约不变",
+            "desc": "组件类名、字号阶梯、动效模块与灵绘-初版完全一致。"
+          }
+        ],
+        "specs": [
+          {
+            "group": "颜色",
+            "label": "页面底色",
+            "value": "#0b0d12"
+          },
+          {
+            "group": "颜色",
+            "label": "主文字",
+            "value": "#eef1f7"
+          },
+          {
+            "group": "颜色",
+            "label": "描边",
+            "value": "#2a3140"
+          },
+          {
+            "group": "颜色",
+            "label": "主强调色",
+            "value": "#a78bfa"
+          },
+          {
+            "group": "渐变",
+            "label": "主渐变",
+            "value": "100deg 青、薰衣草、霓虹粉、琥珀依次过渡"
+          },
+          {
+            "group": "字体",
+            "label": "中文标题",
+            "value": "800 / 1.06 / -.03em"
+          },
+          {
+            "group": "形状",
+            "label": "卡片圆角",
+            "value": "22px · 按钮 999px"
+          },
+          {
+            "group": "效果",
+            "label": "玻璃模糊",
+            "value": "blur(14px)"
+          },
+          {
+            "group": "效果",
+            "label": "光晕",
+            "value": "blur(100px) / opacity .34"
+          },
+          {
+            "group": "布局",
+            "label": "内容最大宽",
+            "value": "1360px"
+          }
+        ],
+        "useCases": [
+          "开发者工具",
+          "数据看板",
+          "夜间模式",
+          "游戏与社区"
+        ],
+        "changelog": [
+          {
+            "version": "1.0.0",
+            "date": "2026-12-11",
+            "text": "作为灵绘系列第 2 套风格发布，用于验证同一契约下并列多个风格。"
+          }
+        ],
+        "accent": "#a78bfa"
+      }
+    }
+  ]
+}

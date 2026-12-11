@@ -1,0 +1,72 @@
+/* ============================================================
+ * LingDraw / 灵绘 · 原创主题样式库
+ * 版权所有 © 2026 LingDraw.320300.com。保留所有权利。
+ * 版权域名与名称信息为固定声明，不可删除或修改。
+ * ============================================================ */
+:root {
+  --ld-bg: #ffffff;
+  --ld-bg-2: #f6f6f3;
+  --ld-fg: #0f1115;
+  --ld-muted: #5f6470;
+  --ld-border: #e7e7e2;
+  --ld-on-accent: #ffffff;
+  --ld-accent-1: #f2b21b;
+  --ld-accent-2: #2fcf5a;
+  --ld-accent-3: #7b5cff;
+  --ld-accent-4: #2f6bff;
+  --ld-accent-5: #ff6a2b;
+  --ld-accent-6: #ff3e9a;
+  --ld-accent-7: #12b8e9;
+  --ld-accent-8: #12b886;
+  --ld-primary: #7b5cff;
+  --ld-success: #2fcf5a;
+  --ld-info: #2f6bff;
+  --ld-warn: #f2b21b;
+  --ld-danger: #ff3e9a;
+  --ld-gradient: linear-gradient(100deg,#2f6bff 0%,#7b5cff 35%,#ff3e9a 65%,#f2b21b 100%);
+  --ld-gradient-conic: conic-gradient(from 200deg at 50% 50%,#2f6bff,#7b5cff,#ff3e9a,#f2b21b,#2fcf5a,#2f6bff);
+  --ld-gradient-soft: linear-gradient(150deg,#f1ecff,#ffe9f3 60%,#fff6dc);
+  --ld-font-zh: "PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+  --ld-font-mono: "JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --ld-font-serif: "Instrument Serif",Georgia,"Times New Roman",serif;
+  --ld-font-pixel: "Silkscreen","JetBrains Mono",monospace;
+  --ld-fs-hero: clamp(38px,5vw,78px);
+  --ld-fs-h2: clamp(34px,4.4vw,64px);
+  --ld-fs-body: 18px;
+  --ld-ls-tight: -.03em;
+  --ld-ls-mono: .12em;
+  --ld-r-pill: 999px;
+  --ld-r-sm: 8px;
+  --ld-r-md: 12px;
+  --ld-r-lg: 22px;
+  --ld-r-xl: 28px;
+  --ld-shadow-hover: 0 8px 20px rgba(15,17,21,.08);
+  --ld-shadow-card: 0 20px 40px -30px rgba(15,17,21,.25);
+  --ld-shadow-float: 0 20px 40px -10px rgba(15,17,21,.18);
+  --ld-glass: rgba(255,255,255,.72);
+  --ld-glass-strong: rgba(255,255,255,.88);
+  --ld-blur: blur(14px);
+  --ld-d-fast: .2s;
+  --ld-d-mid: .3s;
+  --ld-d-card: .55s;
+  --ld-d-flow: .8s;
+  --ld-d-reveal: .9s;
+  --ld-d-sheen: 8s;
+  --ld-d-aura: 24s;
+  --ld-d-pulse: 1.8s;
+  --ld-d-bob: 3s;
+  --ld-e-out: cubic-bezier(.2,.7,.2,1);
+  --ld-e-flow: cubic-bezier(.2,.8,.2,1);
+  --ld-e-pop: cubic-bezier(.2,.9,.25,1.2);
+  --ld-aura-blur: 90px;
+  --ld-aura-opacity: .28;
+  --ld-tilt-deg: 9deg;
+  --ld-flow-ry: 32deg;
+  --ld-flow-z: 260px;
+  --ld-dot-spacing: 22px;
+  --ld-dot-r: 2px;
+  --ld-dot-alpha: .55;
+  --ld-max: 1360px;
+  --ld-pad: 24px;
+  --ld-gap: 20px;
+}

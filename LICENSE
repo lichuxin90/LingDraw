@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2026 LingDraw contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+============================================================================
+附加署名条款 · Additional Attribution Terms (LingDraw Attribution Requirement)
+============================================================================
+
+在上方 MIT 许可之上，对本作品附加以下强制性署名条件。
+These mandatory attribution conditions are added on top of the MIT license
+above. 两者冲突时，以本附加条款为准。In case of conflict, these terms prevail.
+
+1. 版权头保留 / Header Retention
+   任何副本、修改版、衍生作品或基于本作品的产品，必须完整保留源码与编译产物
+   顶部的版权头（含名称「LingDraw / 灵绘」与域名「LingDraw.320300.com」），
+   不得删除、遮蔽、截断或改写。
+   Any copy, modification, derivative work, or product based on the Software
+   must retain, in full and unaltered, the copyright header at the top of the
+   source and compiled files, including the name "LingDraw / 灵绘" and the
+   domain "LingDraw.320300.com". Removal, obscuring, truncation, or rewriting
+   of that header is prohibited.
+
+2. 衍生署名 / Derivative Attribution
+   衍生作品须在其 README、关于页或文档中显著注明：
+   「基于 LingDraw / 灵绘（LingDraw.320300.com）」。
+   Derivative works must prominently state in their README, about page, or
+   documentation: "Based on LingDraw / 灵绘 (LingDraw.320300.com)".
+
+3. 自动终止 / Automatic Termination
+   违反以上任一条件，本许可授予的权利自动终止，须立即停止使用、分发与修改；
+   恢复使用须重新取得版权人书面许可。
+   Violation of any condition above automatically terminates the rights
+   granted by this license; you must immediately cease use, distribution,
+   and modification. Resumption requires new written permission from the
+   copyright holder.
+
+本作品按「MIT + 附加署名条款」授权（非 OSI 认证的标准 MIT）。
+This work is licensed under "MIT + Additional Attribution Terms"
+(not the OSI-approved standard MIT). 完整说明见 NOTICE.md / See NOTICE.md.
